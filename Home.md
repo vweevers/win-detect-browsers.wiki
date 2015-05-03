@@ -1,5 +1,20 @@
 Welcome to the win-detect-browsers wiki!
 
+## Browser support
+
+v2.0.0 can detect the following browsers:
+
+- Chrome, Chrome Canary, Chromium
+- Internet Explorer 32 and 64-bit
+- Firefox
+- PhantomJS (via `PATH`, or installed locally or globally with `npm i phantomjs`)
+- Safari
+- Opera (Stable, Beta and Developer)
+
+And theoretically, but not confirmed:
+
+- 64-bit Chrome
+
 ## System support
 
 v2.0.0 has been confirmed to work in the following environments. 
