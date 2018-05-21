@@ -27,4 +27,12 @@ Version | Windows | Node.js  | More info
 
 ### Add a new report
 
-First install tape: `npm i tape tap-spec -g` (tap-spec is optional, for pretty output) and these browsers: Chrome, Firefox, Opera Stable and optionally Opera Beta and Opera Developer. Then run the functional test suite with `tape test.js | tap-spec`. If only Opera Stable is installed, run the test with `tape test.js --no-operaversions | tap-spec`. Secondly, run `win-detect-browsers` and verify the results. Then either [add your report](https://github.com/vweevers/win-detect-browsers/wiki/Home/_edit) to this wiki page or [create a new issue](https://github.com/vweevers/win-detect-browsers/issues/new) if something went wrong. Thanks!
+First run `npm test`. Requires Chrome, Firefox, IE and .NET framework to be installed. There are opt-in functional tests:
+
+- `--opera`: requires Opera Stable, Beta ánd Developer
+- `--phantomjs`: requires `npm i phantomjs-prebuilt -g`;
+- `--canary`: requires Chrome Canary.
+
+These flags can be passed to `npm test` like so: `npm test -- --opera`.
+
+Secondly, run `win-detect-browsers` and verify the results. Then either [add your report](https://github.com/vweevers/win-detect-browsers/wiki/Home/_edit) to this wiki page or [create a new issue](https://github.com/vweevers/win-detect-browsers/issues/new) if something went wrong. Thanks!
