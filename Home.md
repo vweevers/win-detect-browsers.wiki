@@ -18,6 +18,8 @@
 
 Version | Windows | Node.js  | More info
 :------ | :-------|:---------|:-----------
+3.0.0-rc1 | Windows Server 2012 R2 x64 | 32 & 64-bits: 6, 8, 9, 10 | [AppVeyor](https://ci.appveyor.com/project/vweevers/win-detect-browsers)
+3.0.0-rc1 | Windows 10 x64 | 64-bits: 8, 10 | -
 2.0.0, 2.1.0 | Windows Server 2012 R2 x64 | 32 & 64-bits: 0.11.16, 1.8.1 | [AppVeyor](https://ci.appveyor.com/project/vweevers/win-detect-browsers)
 2.0.0 | Windows 8.1 x64 | 0.12.1 | [Output](https://github.com/vweevers/win-detect-browsers/issues/17#issuecomment-98481536)
 2.0.0, 2.1.0 | Windows 7 x86 | 0.10.35 | -
