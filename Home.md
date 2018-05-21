@@ -2,12 +2,15 @@
 
 `win-detect-browsers` can detect the following browsers:
 
-- Chrome 32 and 64-bit, Chrome Canary, Chromium
+- Chrome 32 and 64-bit, Chrome Canary
+- Chromium
 - Internet Explorer 32 and 64-bit
-- Firefox
-- PhantomJS (via `PATH`, or installed locally with `npm i phantomjs`)
+- Firefox, Firefox Developer Edition, Firefox Nightly
+- PhantomJS (via `PATH` or when installed with `npm i phantomjs[-prebuilt] [-g]`)
 - Safari
 - Opera (Stable, Beta and Developer)
+- Maxthon
+- Yandex
 
 ## System support
 
